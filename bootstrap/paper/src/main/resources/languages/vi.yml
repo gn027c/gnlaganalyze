@@ -1,0 +1,7 @@
+messages:
+  prefix: "&8[&6gn&eLagAnalyze&8] &r"
+  reload: "&aPlugin đã được tải lại thành công!"
+  no-permission: "&cBạn không có quyền thực hiện hành động này!"
+  error:
+    config:
+      invalid-value: "&cGiá trị cấu hình không hợp lệ: {path}"

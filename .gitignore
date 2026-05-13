@@ -1,0 +1,11 @@
+scripts/*
+.serena
+*.jar
+.gradle/
+build/
+.idea/
+*.class
+*.log
+bin/
+out/
+.env

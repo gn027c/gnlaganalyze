@@ -1,0 +1,17 @@
+name: gnlaganalyze
+version: 1.0.0
+main: com.gn027c.laganalyze.paper.gnlaganalyze
+api-version: '1.21'
+author: gn027c
+description: Lag Analysis and Optimization Plugin
+website: https://github.com/gn027c/gnlaganalyze
+permissions:
+  gnlaganalyze.admin:
+    description: Admin permission for gnlaganalyze
+    default: op
+
+commands:
+  laganalyze:
+    description: Main command for gnlaganalyze
+    aliases: [lag, gnlag]
+    permission: gnlaganalyze.admin
